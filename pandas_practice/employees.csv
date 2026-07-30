@@ -1,0 +1,13 @@
+employee_id,name,age,department,salary,city,join_date
+1001,Alice,25,IT,8500,Hangzhou,2022-03-12
+1002,Bob,31,HR,12000,Shanghai,2021-07-18
+1003,Charlie,29,IT,9800,Hangzhou,2023-01-05
+1004,David,35,Finance,15000,Beijing,2019-09-20
+1005,Eva,27,IT,10500,Shanghai,2022-11-02
+1006,Frank,40,Finance,18000,Beijing,2018-04-16
+1007,Grace,24,Marketing,7600,Hangzhou,2024-02-10
+1008,Henry,33,HR,12800,Shenzhen,2020-06-30
+1009,Ivy,30,Marketing,9800,Shanghai,2021-12-01
+1010,Jack,26,IT,9200,Shenzhen,2023-05-08
+1011,Kate,38,Finance,17200,Beijing,2017-08-14
+1012,Leo,28,HR,11500,Hangzhou,2022-09-09
